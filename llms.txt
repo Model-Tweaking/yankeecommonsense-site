@@ -1,0 +1,128 @@
+# Yankee CS
+
+> Don't buy junk. New England common sense, daily handpicked Amazon deals. Real people pick every product; AI checks before posting.
+
+Site: https://yankeecommonsense.com/
+
+## How picks are made
+
+- A person chooses every product. AI verifies the product, price-checks it across sources & builds the page before it posts.
+- Every price carries the date it was checked. Prices can change after that date; shoe prices vary by size & color.
+- Yankee CS does not sell these products — each link takes you to the retailer that does. As an Amazon Associate, Yankee CS earns from qualifying purchases.
+- The site is built by ModelTweaking (https://modeltweaking.com), embedded AI specialists for business teams.
+- Picks run in two lanes: a seasonal lane that rotates with the New England year (winter, mud season, garden & yard, outdoor) & a permanent Home Comfort lane for the 55+ household — sleep, warmth, air, ease at home & storm backup.
+- Amazon Picks: https://yankeecommonsense.com/amazon.html — latest Amazon picks with checked prices & tagged links.
+- Shop by Brand: https://yankeecommonsense.com/brands.html — pick a brand & browse its whole Amazon store through a tagged link. Brands: K2, Hey Dude, Carhartt, Oakley, NOCO, Schumacher Electric, Nike, Owala, Amazon Essentials, ASICS, Hydro Flask, Stanley, Apple, Anker, UGREEN, Dyson, DJI, EcoFlow, Roborock, eufy, Segway, Nespresso, KitchenAid, Le Creuset, SMEG, OXO, De'Longhi, UGG, CozyBliss, Laneige, Biodance, Therabody, Coach, Spanx, Clinique, Aveda, Paula's Choice & Common Sense Herbs (store pages supplied by Chris, Dec 7–8, 2026). Most brand cards also name one featured product with a tagged Amazon product link.
+
+## Current picks, newest first
+- Nobody Wants Another Chatbot. They Want the Driveway Shoveled. (Dec 19, 2026): Hardware-store clerks, Reddit agent builders, and one practical point: people want chores finished, not another chatbot to talk to. https://yankeecommonsense.com/nobody-wants-another-bot.html
+- K2 for New England Winter: Afterblack, Maysis and Mindbender 88 (Dec 18, 2026): three K2 cards with prices checked Dec 18, 2026, 3:16 PM ET. https://yankeecommonsense.com/k2-winter-gear.html
+- K2 Afterblack Snowboard (Dec 18, 2026): $539.95 at Amazon (checked Dec 18, 2026, 3:16 PM ET) - ASIN B0H2ND5YHS. https://yankeecommonsense.com/#pick-2026-12-18-k2-afterblack
+- K2 Maysis Snowboard Boots (Dec 18, 2026): $379.95 at Amazon (checked Dec 18, 2026, 3:16 PM ET) - ASIN B0H2NB8BZ4. https://yankeecommonsense.com/#pick-2026-12-18-k2-maysis-boots
+- K2 Mindbender 88 Skis (Dec 18, 2026): $799.95 at Amazon (checked Dec 18, 2026, 3:16 PM ET) - ASIN B0H4HWFL7L. https://yankeecommonsense.com/#pick-2026-12-18-k2-mindbender-88
+
+- East Burke, Vermont Vacation Spotlight No. 1 (Dec 16, 2026): Burke Mountain skiing (53 trails, 2,011 ft vertical), slopeside Burke Mountain Hotel, uphill first tracks & Kingdom Trails. https://yankeecommonsense.com/east-burke-vermont.html
+
+- New England Vacations (Dec 16, 2026): new travel channel guide to destinations across Maine, New Hampshire, Vermont, Massachusetts, Rhode Island & Connecticut. https://yankeecommonsense.com/new-england-vacations.html
+
+- Avinox eMTB (Dec 16, 2026): Amflow PR Carbon, $4,999, Avinox M2, removable 800Wh battery. https://yankeecommonsense.com/amflow-pr-carbon-avinox.html
+- Muse Charm (Dec 15, 2026): Meta's $299 pocket device for its Muse personal AI agent — press, talk, hand it off; 2-inch OLED, cameras, Verizon 5G with 12 months included. Chris uses Muse daily; not an affiliate link. https://yankeecommonsense.com/muse-charm.html
+- Premier Protein Shakes (Dec 15, 2026): why ready-to-drink protein shakes went mainstream, with Core Power Fairlife 26g 12 pack $41.88, Soylent Complete 30g plant protein 12 pack $39.00 & Orgain Organic Vegan Protein powder $34.98, checked Dec 15, 2026. https://yankeecommonsense.com/premier-protein-shakes.html
+- HEYDUDE Women's Reyes Suede Ankle Boot (Dec 15, 2026): suede ankle boot in Espresso, easy-on fit, elastic laces, dual pull tabs, foam insole, water-repellant finish & lightweight outsole. $47.74 at Amazon, checked Dec 15, 2026 · 6:40 AM ET. https://yankeecommonsense.com/amazon.html#pick-2026-12-15-heydude-reyes
+- Premium eMTB Deals (Dec 15, 2026): five premium electric mountain bikes at evo & Jenson USA, 20% to 53% off, prices checked Dec 15, 2026. https://yankeecommonsense.com/premium-emtb-deals.html
+
+- Gotrax R1 Folding Electric Bike (Dec 14, 2026): 20-inch folding electric bike, 500W peak motor, 48V battery, 5 pedal-assist levels, smart display, dual brakes & rear rack, listing range up to 40 miles. $563.99 at Amazon, checked Dec 14, 2026 · 4:28 PM ET. https://yankeecommonsense.com/amazon.html#pick-2026-12-14-gotrax-r1
+- Jasion EB5 MAX Electric Bike (Dec 14, 2026): 26 by 4-inch fat-tire electric mountain bike, 720Wh battery, peak 2000W motor, dual suspension, fenders & rear rack, listing range up to 65 miles. $749.00 at Amazon, checked Dec 14, 2026 · 4:27 PM ET. https://yankeecommonsense.com/amazon.html#pick-2026-12-14-jasion-eb5-max
+- Schwinn High Timber Electric Mountain Bike (Dec 14, 2026): black 27.5-inch electric mountain bike, 350W motor, front suspension & disc brakes. $699.99 at Amazon, checked Dec 14, 2026 · 4:21 PM ET. https://yankeecommonsense.com/amazon.html#pick-2026-12-14-schwinn-high-timber
+- Heybike Ranger 2.0 Foldable Electric Bike (Dec 14, 2026): foldable step-thru fat-tire e-bike, 600Wh removable battery & peak 2000W motor, listing range up to 70 miles. $699.99 at Amazon, checked Dec 14, 2026 · 4:20 PM ET. https://yankeecommonsense.com/amazon.html#pick-2026-12-14-heybike-ranger-2
+- Heybike Cityscape 2.0 Electric Bike (Dec 14, 2026): 26-inch electric commuter bike, 468Wh removable battery, 7-speed & UL certified, listing range 50 miles. $399.99 at Amazon, checked Dec 14, 2026 · 4:21 PM ET. https://yankeecommonsense.com/amazon.html#pick-2026-12-14-heybike-cityscape-2
+- Men's Big Feet Furry Monster Slippers (Dec 14, 2026): warm novelty winter slippers shaped like giant furry monster feet. $24.29 at Amazon, checked Dec 14, 2026 · 9:21 AM ET. https://yankeecommonsense.com/amazon.html#pick-2026-12-14-big-feet-slippers
+- ToiLight Toilet Bowl Night Light (Dec 14, 2026): motion-sensor toilet bowl night light for 2 a.m. trips without the blinding bathroom switch. $13.99 at Amazon, checked Dec 14, 2026 · 9:20 AM ET. https://yankeecommonsense.com/amazon.html#pick-2026-12-14-toilight
+- OTOTO Beardy Gnome Dish Brush (Dec 14, 2026): gnome dish brush & vegetable brush with handle & drip tray. $12.95 at Amazon, checked Dec 14, 2026 · 9:20 AM ET. https://yankeecommonsense.com/amazon.html#pick-2026-12-14-ototo-beardy
+- OTOTO Gracula Garlic Press (Dec 14, 2026): vampire garlic press & mincer for garlic, ginger, chili, nuts & herbs. $14.95 at Amazon, checked Dec 14, 2026 · 9:19 AM ET. https://yankeecommonsense.com/amazon.html#pick-2026-12-14-ototo-gracula
+- Kids LED Light-Up Shoes (Dec 14, 2026): jiandian Glow LED light-up sneakers for boys & girls, navy & orange web-style high-tops with bright flashing soles. $39.99 at Amazon, checked Dec 14, 2026 · 7:54 AM ET. https://yankeecommonsense.com/amazon.html#pick-2026-12-14-flashing-shoes
+- Kids Retractable Roller Sneakers (Dec 14, 2026): jiandian children's roller sneakers with retractable flashing wheels, black & green, glowing soles. $39.99 at Amazon, checked Dec 14, 2026 · 7:54 AM ET. https://yankeecommonsense.com/amazon.html#pick-2026-12-14-retractable-roller-shoes
+- Kids Roller Shoes with LED Soles (Dec 14, 2026): GIMKOUNN kids roller shoes, USB rechargeable, 2 wheels, 16 LED light modes, pink glitter. $39.99 at Amazon, checked Dec 14, 2026 · 7:54 AM ET. https://yankeecommonsense.com/amazon.html#pick-2026-12-14-roller-shoes
+
+- Yodeling Pickle (Dec 13, 2026): A musical pickle that yodels at the push of a button. Pure desk-toy nonsense for a stocking, a white-elephant swap, or the coworker who has everything sensible already. $13.99 at Amazon, checked Dec 13, 2026 · 9:39 AM ET. https://yankeecommonsense.com/amazon.html#pick-2026-12-13-yodeling-pickle
+- Screaming Goat (Dec 13, 2026): A little goat that lets out a proper scream when you press it. Small, loud, & built for the exact moment a meeting, a kitchen, or a gift exchange needs derailing. Check the current price on the listing. On Amazon. https://yankeecommonsense.com/amazon.html#pick-2026-12-13-screaming-goat
+- Useless Box (Dec 13, 2026): Flip the switch & a little hand pops out to flip it right back off. That is the whole product. It does nothing else, & it does that one thing with total confidence. $16.85 at Amazon, checked Dec 13, 2026 · 9:39 AM ET. https://yankeecommonsense.com/amazon.html#pick-2026-12-13-useless-box
+- Toilet Timer (Dec 13, 2026): A sand timer for the bathroom, made to put a polite limit on phone-scrolling sessions that were only supposed to take a minute. Check the current price on the listing. On Amazon. https://yankeecommonsense.com/amazon.html#pick-2026-12-13-toilet-timer
+- Tube Guy (Dec 13, 2026): A mini inflatable tube guy, the wacky waving kind from car lots, sized for a desk or a dashboard. Plug him in & let him flail through the workday. $9.99 at Amazon, checked Dec 13, 2026 · 9:39 AM ET. https://yankeecommonsense.com/amazon.html#pick-2026-12-13-tube-guy
+
+- Alpine Swiss Men's Snowboard Boots (Dec 12, 2026): Men's all-mountain snowboard boots with a medium flex, traditional lacing & a removable body-heat moldable liner with ankle hold. Waterproof synthetic leather & nylon upper, rubber outsole with ice spikes. Check your size on the listing — half sizes round up. On Amazon. https://yankeecommonsense.com/amazon.html#pick-2026-12-12-alpine-swiss-snowboard-boots
+- Nordica The Cruise Men's Ski Boots (Dec 12, 2026): Men's ski boots in black with a wide 104mm last & moldable, comfort-first fit aimed at beginner to intermediate skiers. Easy entry matters on a cold morning in the lodge. Check your mondo size & flex on the listing before you buy. On Amazon. https://yankeecommonsense.com/amazon.html#pick-2026-12-12-nordica-cruise-ski-boots
+- Rossignol Tactic Alpine Ski Poles 125cm (Dec 12, 2026): Alpine ski poles, 125cm in grey, with an aluminum dural shaft. No gimmicks, just the right length & a grip you can hold with gloves on. Check the length against your height on the listing. On Amazon. https://yankeecommonsense.com/amazon.html#pick-2026-12-12-rossignol-tactic-ski-poles
+- Rossignol Evader Snowboard 149 (Dec 12, 2026): All-mountain snowboard, 149, for men & women learning & progressing. AmpTek Auto-Turn profile, directional shape, softer flex up front & stiffer in the rear, wood core. Board only — bindings are separate, so check compatibility on the listing. On Amazon. https://yankeecommonsense.com/amazon.html#pick-2026-12-12-rossignol-evader-snowboard
+- Rossignol Forza 20° Xpress Downhill Skis with Bindings (Dec 12, 2026): Downhill carving skis with Xpress bindings included, for beginner to intermediate men & women. Poplar wood core, fiberglass & an oversize sidecut for steering control & edge grip on groomers. Check your length on the listing. On Amazon. https://yankeecommonsense.com/amazon.html#pick-2026-12-12-rossignol-forza-20-xpress-skis
+
+- Apple iPad Pro 13" (M4) 1TB (Dec 11, 2026): Ultra Retina XDR display, 1TB storage. $1,499 at Amazon, was $1,899, checked Dec 11, 2026 · 6:22 PM ET. Daily pick Dec 11, 2026. https://yankeecommonsense.com/amazon.html#pick-2026-12-11-ipad-pro
+- Apple iPad Pro 13" (M4) 512GB Cellular (Dec 11, 2026): Ultra Retina XDR display, 512GB, Wi-Fi 6E + 5G cellular, Space Black. $1,299 at Amazon, was $1,499, checked Dec 11, 2026 · 6:25 PM ET. Daily pick Dec 11, 2026. https://yankeecommonsense.com/amazon.html#pick-2026-12-11-ipad-pro-512
+
+- Beats Fit Pro Wireless Earbuds (Dec 11, 2026): true wireless noise cancelling, Beats White, sweat resistant, Apple & Android compatible. $115.95 at Amazon, was $199.95, checked Dec 11, 2026 · 6:25 PM ET. Daily pick Dec 11, 2026. https://yankeecommonsense.com/amazon.html#pick-2026-12-11-beats-fit-pro
+
+- Ecarpat 26" Fat Tire Mountain Bike (Dec 11, 2026): 26 inch full-suspension mountain bike with 4-inch fat tires, 21 speeds, disc brakes & a durable steel frame in gray. $389.69 at Amazon, checked Dec 11, 2026 · 6:06 PM ET. Daily pick Dec 11, 2026. https://yankeecommonsense.com/amazon.html#pick-2026-12-11-ecarpat-fat-bike
+
+- Boxbollen Boxing Reflex Ball (Dec 11, 2026): App-connected punch counter, hand-eye coordination training, red, all ages. $26.98 at Amazon, checked Dec 11, 2026 · 2:18 PM ET. Daily pick Dec 11, 2026. https://yankeecommonsense.com/amazon.html#pick-2026-12-11-boxbollen
+
+- PULIDIKI Car Cleaning Gel (Dec 11, 2026): Universal car interior cleaning gel putty for vents, cup holders & crevices. $6.29 at Amazon, checked Dec 11, 2026 · 2:18 PM ET. Daily pick Dec 11, 2026. https://yankeecommonsense.com/amazon.html#pick-2026-12-11-pulidiki
+
+- STANLEY Quencher H2.0 FlowState Tumbler 30 oz Peony (Dec 11, 2026): handle & straw, 3-position lid, cup-holder compatible, insulated stainless, BPA-free, $20 at Amazon, was $40 (checked Dec 11, 2026). https://yankeecommonsense.com/#pick-2026-12-11-stanley-quencher
+
+- TempPro TempSpike 500ft Wireless Meat Thermometer (Dec 10, 2026): upgraded probe, IPX8 waterproof, rechargeable, RF & Bluetooth, for oven, smoker & grill, 4.5 stars (4,208), 4K+ bought past month, Black, $35.99 at Amazon (checked Dec 10, 2026), 10% off $39.99 list. https://yankeecommonsense.com/#pick-2026-12-10-temppro-tempspike
+
+- Apple AirPods 5 with Active Noise Cancellation (Dec 10, 2026): H2 chip, USB-C case, Live Translation, style without Wireless Charging Case, Amazon's Choice, $89.00 at Amazon (checked Dec 10, 2026), 31% off $129.00 list. https://yankeecommonsense.com/#pick-2026-12-10-airpods-5
+
+- HEYDUDE Women's Austin Lift Platform Mule, Tan Suede (Dec 9, 2026): lightweight slip-on, 34mm platform, #1 Best Seller in Women's Loafers & Slip-Ons, $35.00 at Amazon (checked Dec 9, 2026), 56% off $79.99 list. https://yankeecommonsense.com/#pick-2026-12-09-heydude-austin-lift
+
+- LEGO Star Wars Gingerbread AT-AT Walker 40806 (Dec 9, 2026): 697 pieces, Gingerbread Darth Vader minifigure, ages 10+, $35.99 at Amazon (checked Dec 9, 2026). https://yankeecommonsense.com/#pick-2026-12-09-lego-gingerbread-at-at
+
+- Apple AirPods Pro 3 (Dec 9, 2026): noise cancelling, heart-rate sensing, USB-C case, $149.00 at Amazon (checked Dec 9, 2026). https://yankeecommonsense.com/#pick-2026-12-09-airpods-pro-3
+
+- Apple Watch Series 11 (Dec 9, 2026): 42mm GPS, space gray aluminum, black sport band, $259.99 at Amazon (checked Dec 9, 2026). https://yankeecommonsense.com/#pick-2026-12-09-apple-watch-series-11
+
+- AirPods 4 with Active Noise Cancellation (Dec 9, 2026): USB-C case, H2 chip, $119.97 at Amazon (checked Dec 8, 2026). https://yankeecommonsense.com/#pick-2026-12-09-airpods-4-anc
+
+- Völkl Revolt 86 (Dec 8, 2026): men's park skis, bamboo woodcore, lengths 148-180cm, on Amazon. https://yankeecommonsense.com/#pick-2026-12-08-volkl-revolt-86
+
+- Nordica Enforcer 89 (Dec 8, 2026): men's all-mountain skis, titanal reinforced, sold flat, on Amazon. https://yankeecommonsense.com/#pick-2026-12-08-nordica-enforcer-89
+
+- K2 Mindbender 85 (Dec 8, 2026): men's all-mountain skis with 11 DIN bindings included, lengths 156-177cm, on Amazon. https://yankeecommonsense.com/#pick-2026-12-08-k2-mindbender-85
+
+- Five All-Mountain Skis Worth a Look (Dec 8, 2026): Nordica Enforcer 94, Völkl M7 Mantra, Blizzard Rustler 9, Elan Ripstick 96 Black Edition & Atomic Bent 100, with tagged Amazon search links (prices vary by length & model year; most sold flat without bindings). https://yankeecommonsense.com/#pick-2026-12-08-ski-roundup
+
+- DJI Mini 4K Combo (Dec 8, 2026): sub-249g 4K camera drone, two batteries for 62 minutes, no FAA registration, $389.00 at Amazon (checked Dec 8, 2026). https://yankeecommonsense.com/#pick-2026-12-08-dji-mini-4k
+
+- Roborock Qrevo Pro (Dec 8, 2026): robot vacuum & mop with hot-water self-cleaning dock & FlexiArm edge mopping, $349.99 at Amazon (checked Dec 8, 2026). https://yankeecommonsense.com/#pick-2026-12-08-roborock-qrevo
+
+- Segway Ninebot Max G2 (Dec 8, 2026): electric scooter, up to 43 miles range, 22 mph, dual suspension, $629.99 at Amazon (checked Dec 5, 2026). https://yankeecommonsense.com/#pick-2026-12-08-segway-max-g2
+
+- The Charging Bundle (Dec 8, 2026): two pieces for the whole bag — Anker Prime Power Bank 27,650mAh 250W, $179.99 at Amazon (checked Dec 8, 2026) + UGREEN Nexode 65W GaN Charger, $23.98 at Amazon (checked Dec 7, 2026). Bundle total $203.97. https://yankeecommonsense.com/#pick-2026-12-08-charging
+
+- eufy SoloCam S340 (Dec 8, 2026): dual-lens 3K solar security camera, 360 pan & tilt, no monthly fee, $139.99 at Amazon (checked Dec 6, 2026). https://yankeecommonsense.com/#pick-2026-12-08-eufy-s340
+
+- PlayStation 5 Portal Remote Player (Dec 8, 2026): streams PS5 & PS4 games over Wi-Fi to an 8-inch handheld, $249.00 at Amazon (checked Dec 8, 2026). https://yankeecommonsense.com/#pick-2026-12-08-ps5-portal
+
+- Nerve Control by Common Sense Herbs (Dec 8, 2026): herbal calming blend, 120 tablets, $26.99 at Amazon (checked Dec 8, 2026). https://yankeecommonsense.com/#pick-2026-12-08-nerve-control
+
+- The Storm Ready Bundle (Dec 7, 2026): three pieces for the wind day — NOCO Boost Plus GB40 Jump Starter, $99.95 at Amazon (checked Dec 3, 2026) + Anker Nano 10,000mAh Power Bank, $37.99 at Amazon (checked Nov 27, 2026) + Lepro 1000LM Rechargeable LED Lantern, $31.99 at Amazon (checked Dec 7, 2026). Bundle total $169.93. https://yankeecommonsense.com/#pick-2026-12-06-storm
+
+- Her Christmas List (Dec 7, 2026): six pieces for her Christmas in one cart — Time Resistance Leather Jewelry Roll, $100.00 at Amazon (checked Dec 6, 2026) + Victoria's Secret eGift Card, Holiday design, $100, $100.00 at Amazon (checked Nov 20, 2026) + Michael Kors Women's Zadie Small Top-zip Crossbody, $64.75 at Amazon (checked Dec 7, 2026) + Lacoste Relaxed Fit Fleece Crew Neck Sweatshirt, Cookie, $82.18 at Amazon (checked Dec 7, 2026) + UGG Women's Elea Spotted Slip-On, Chestnut, $97.99 at Amazon (checked Nov 28, 2026) + Tatcha's Travel Essentials Set, $63.00 at Amazon (checked Dec 6, 2026). Bundle total $507.92. https://yankeecommonsense.com/#pick-2026-12-07-wife-gift-2
+
+- The Gift for Your Wife (Dec 6, 2026): two clicks for the man with no gift idea — CeraVe Moisturizing Cream, 19oz, $18.96 at Amazon (checked Dec 6, 2026) + SEPHORA Physical Gift Card, $100, $100.00 at Amazon (checked Dec 6, 2026). Bundle total $118.96. https://yankeecommonsense.com/#pick-2026-12-06-wife-gift
+
+- The Snowblade Kit (Dec 6, 2026): seven pieces built around snowblades that strap onto regular winter boots — Mini Short Ski Skates (Pro Version), $77.99 at Amazon (checked Dec 6, 2026) + Hey Dude Bradley II Classic Boots, Chipmunk, $57.00 at Amazon (checked Dec 6, 2026) + Retrospec Comstock Ski Helmet, $47.99 at Amazon (checked Dec 6, 2026) + Oakley O Frame L 2.0 Snow Goggles, $68.00 at Amazon (checked Dec 6, 2026) + Hey Dude Horseshoe Pullover Hoodie, $39.99 at Amazon (checked Dec 6, 2026) + CNBQDD Ripstop Cargo Pants, $35.99 at Amazon (checked Dec 6, 2026) + ihuan Winter Waterproof Ski Gloves, $17.99 at Amazon (checked Dec 5, 2026). Bundle total $344.95. https://yankeecommonsense.com/#pick-2026-12-06-snowblade
+
+- The Shovel-the-Driveway Bundle (Dec 5, 2026): five pieces for clearing snow — Hey Dude Bradley II Classic Boots, $56.99 at Amazon (checked Dec 3, 2026) + Minus33 Chocorua Men's Midweight Wool Crew, $89.99 at Amazon (checked Dec 5, 2026) + Minus33 Merino Wool Glove Liner, $19.99 at Amazon (checked Dec 5, 2026) + Turtle Fur Chelonia 150 Double-Layer Neck Warmer, $20.00 at Amazon (checked Dec 5, 2026) + HotHands Hand Warmers, 10 pairs, $7.48 at Amazon (checked Dec 2, 2026). Bundle total $194.45. https://yankeecommonsense.com/#pick-2026-12-05-shovel
+
+- The EV Winter Road Trip Bundle (Dec 5, 2026): five pieces for a New England EV trip — Lectron Portable Level 2 J1772 Charger (WiFi version, 40A, NEMA 14-50), $279.99 at Amazon (checked Dec 4, 2026) + LZSTEC EV Charger Port Cover, $16.99 at Amazon (checked Nov 26, 2026) + Stalwart 12V Heated Car Blanket, red plaid, $35.96 at Amazon (checked Dec 5, 2026) + AstroAI AIRUN H Tire Inflator, $25.83 at Amazon (checked Nov 23, 2026) + NOCO Boost Plus GB40 Jump Starter, $99.95 at Amazon (checked Dec 3, 2026). Bundle total $458.72. https://yankeecommonsense.com/#pick-2026-12-05-ev
+
+- The Better Sleep Bundle (Dec 4, 2026) — first pick in the Home Comfort lane: Osteo Cervical Pillow, $33.32 at Amazon (50% off the $66.65 list, checked Dec 4, 2026) + Bedsure Heated Blanket Throw, olive green 50x60, $44.99 at Amazon (35% off the $68.99 list, checked Nov 22, 2026). Bundle total $78.31. https://yankeecommonsense.com/#pick-2026-12-04-sleep
+
+- The Errand Run Bundle (Dec 4, 2026): five pieces — Hey Dude Wally Warmth sherpa-lined slip-ons, from $35.00 at Amazon (checked Nov 28, 2026) + Darn Tough Hiker Micro Crew socks, style 1466, $26.00 at Amazon (checked Dec 3, 2026) + Carhartt A18 Knit Cuffed Beanie, $19.99 at Amazon (checked Dec 3, 2026) + Achiou Touchscreen Knit Gloves, from $5.98 at Amazon (checked Nov 29, 2026) + HotHands Hand Warmers, 10 pairs, $7.48 at Amazon (checked Dec 2, 2026). Bundle total from $94.45. https://yankeecommonsense.com/#pick-2026-12-04-errand
+
+- The Wally Warmth Bundle (Dec 4, 2026): Hey Dude Wally Warmth sherpa-lined slip-ons, from $35.00 at Amazon (50% off the $69.99 list, checked Nov 28, 2026) + Darn Tough Hiker Micro Crew socks, style 1466, $26.00 at Amazon (checked Dec 3, 2026). Bundle total from $61.00. https://yankeecommonsense.com/#pick-2026-12-04-bonus
+- The Bradley II Bundle (Dec 4, 2026): Hey Dude Bradley II Classic Boots, $56.99 at Amazon (checked Dec 3, 2026) + Nikwax Nubuck & Suede Proof, $10.65 at Amazon (checked Dec 3, 2026). Bundle total $67.64. https://yankeecommonsense.com/#pick-2026-12-04
+- Yaktrax Pro Traction Device (Dec 3, 2026): under $30 at Amazon, checked Dec 3, 2026. https://yankeecommonsense.com/#pick-2026-12-03
+- NOCO Boost Plus GB40 Jump Starter (Dec 2, 2026): $99.95 at Amazon, checked Dec 3, 2026. https://yankeecommonsense.com/#pick-2026-12-02
+- AAA Winter Roadside Emergency Kit, 66-piece (Dec 1, 2026): $47.15 at Safety Kits Plus, checked Nov 29, 2026. https://yankeecommonsense.com/#pick-2026-12-01
