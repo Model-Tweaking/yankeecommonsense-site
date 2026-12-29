@@ -1,0 +1,19 @@
+{
+  "built_by": "https://modeltweaking.com",
+  "capabilities": [
+    "Human-selected Amazon picks",
+    "AI pre-publication verification",
+    "New England seasonal & Home Comfort guides",
+    "New England destination coverage"
+  ],
+  "description": "Yankee Common Sense: a person picks every product, AI verifies before posting. As an Amazon Associate, Yankee Common Sense earns from qualifying purchases. Built by ModelTweaking.",
+  "disclosure": "As an Amazon Associate, Yankee Common Sense earns from qualifying purchases.",
+  "independent": true,
+  "links": {
+    "amazon_picks": "https://yankeecommonsense.com/amazon.html",
+    "brands": "https://yankeecommonsense.com/brands.html",
+    "llms_txt": "https://yankeecommonsense.com/llms.txt"
+  },
+  "name": "Yankee Common Sense",
+  "url": "https://yankeecommonsense.com"
+}
